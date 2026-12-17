@@ -8,11 +8,17 @@
 
 <p align="center">No parcel, no payout. Late means refunded. No review without a receipt.</p>
 
+<p align="center"><a href="https://whitechain.io"><img src="docs/brand/whitechain-logo.svg" height="40" alt="Whitechain"></a></p>
+
+<p align="center">🥇 1st place, Whitechain sponsor prize at ETHGlobal Mumbai 2026</p>
+
+<p align="center">Operate: Stablecoin Payments for Business · <a href="https://ethglobal.com/showcase/pop-qdjot">ETHGlobal showcase</a></p>
+
 </div>
 
 A USDT checkout for sellers on Instagram, WhatsApp, Facebook and small websites. The payment comes back to the buyer automatically if the parcel is late, and it is paid out when the buyer's own code is entered at the door.
 
-Built from scratch at ETHGlobal Mumbai 2026 (Whitechain, Arkiv and World prize tracks).
+Built from scratch at ETHGlobal Mumbai 2026. Winner of the Whitechain "Operate: Stablecoin Payments for Business" track (1st place). Also built for the Arkiv and World prize tracks.
 
 1. **"If it doesn't arrive, you get your money back automatically. Nobody can stop that refund, including us."** Anyone can trigger the refund after a missed deadline, and it can only go to the buyer. (One honest exception is listed under [limits](#8-honest-limits).)
 2. **"The money is released by the buyer's code at the door; our courier key can't release a single rupee."** The courier can only report a refused handover. Only the contract decides what happens to the money.
